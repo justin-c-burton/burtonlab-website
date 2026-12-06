@@ -290,3 +290,7 @@ figcaption { font-size: .92rem; color: var(--muted); margin-top: .6rem; line-hei
 .prose.with-badge { max-width: calc(var(--measure) + 164px); }
 h1, h2, h3, h4, .sec-h, .tagline { text-wrap: balance; }
 p, li, figcaption, dd { text-wrap: pretty; }
+/* Featured video: full content width, above the smaller clips */
+.vid.feature { margin: 0 0 1.75rem; }
+.vid.feature .ph.video { width: 100%; }
+.vid.feature figcaption { max-width: var(--measure); }
